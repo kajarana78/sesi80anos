@@ -1,0 +1,16 @@
+SESI 80 ANOS — BASE LIGADA AO GITHUB
+
+Repositório já configurado:
+https://github.com/kajarana78/sesi80anos.git
+
+PASSOS:
+
+1. Apague a pasta antiga C:\SESI80ANOS.
+2. Extraia este ZIP em C:\SESI80ANOS.
+3. Execute 01_INSTALAR.bat.
+4. Execute 02_ENVIAR_GITHUB.bat.
+5. O GitHub poderá abrir uma tela para autorização. Autorize.
+6. Atualize a página do repositório no navegador.
+7. Depois, na Vercel, importe o repositório sesi80anos.
+
+Nesta etapa ainda não há Supabase, câmera, mural ou painel.
