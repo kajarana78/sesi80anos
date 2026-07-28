@@ -52,7 +52,7 @@ export default function Projecao() {
         }}
         >
 
-        PROJEÇÃO
+        Você faz parte dessa história.
 
         </h1>
 

@@ -60,7 +60,7 @@ export default function Home() {
 
           <div className="titulo">
             <span>MURAL VIVO</span>
-            <h1>Você faz parte dessa história.</h1>
+            <h1>Cadastre-se e curta a visita.</h1>
           </div>
 
         </header>
