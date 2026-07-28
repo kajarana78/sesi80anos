@@ -1,0 +1,7 @@
+1. Extraia tudo diretamente em C:\SESI80ANOS.
+2. Aceite substituir os arquivos.
+3. Execute ATUALIZAR_GITHUB.bat.
+4. Aguarde a mensagem ATUALIZACAO ENVIADA COM SUCESSO.
+5. A Vercel publica automaticamente em 1 a 3 minutos.
+
+Esta etapa adiciona a tela de cadastro com nome, telefone e validação.
